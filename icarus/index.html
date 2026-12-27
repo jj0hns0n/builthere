@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>builthere.ai | Icarus: the world's airspace on one map</title>
-<meta name="description" content="Icarus puts the aeronautical data that more than a hundred countries publish on one map, with live aircraft, weather and procedure design tools. Built by Jeff Johnson with Claude Code.">
+<title>builthere.ai | Icarus: the world's aviation data and the tools that work on it</title>
+<meta name="description" content="Charts from 119 countries, live traffic, weather, flight planning, procedure design, two simulators and an electronic flight bag. Built by Jeff Johnson with Claude Code.">
 <link rel="canonical" href="https://builthere.ai/icarus/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://builthere.ai/icarus/">
-<meta property="og:title" content="Icarus: the world's airspace on one map">
-<meta property="og:description" content="The aeronautical data that more than a hundred countries publish, on one map, with live aircraft, weather and procedure design tools. Built with Claude Code.">
+<meta property="og:title" content="Icarus: the world's aviation data, and the tools that work on it">
+<meta property="og:description" content="Charts from 119 countries, live traffic, weather, flight planning, procedure design, two simulators and an electronic flight bag. Built with Claude Code.">
 <meta property="og:image" content="https://builthere.ai/img/icarus-tracks.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23e8e2d8' text-anchor='middle'%3Eb%3C/text%3E%3C/svg%3E">
@@ -22,15 +22,15 @@
 <main>
   <header>
     <div class="wordmark"><a href="/">builthere<span>.ai</span></a></div>
-    <h1>Icarus: the world's airspace on one map.</h1>
-    <p class="tagline">A project of my own, built with Claude Code from 23 December 2026. It's for planning and exploration, and <strong>not for navigation</strong>.</p>
+    <h1>Icarus: the world's aviation data, and the tools that work on it.</h1>
+    <p class="tagline">Charts, live traffic, weather, flight planning, procedure design, two simulators and an electronic flight bag. A project of my own, built with Claude Code since 23 December 2026, and <strong>not for navigation</strong>.</p>
   </header>
 
   <figure class="film">
     <video controls muted playsinline preload="none" poster="/icarus/highlights.webp" width="1280" height="720">
       <source src="/icarus/highlights.mp4" type="video/mp4">
     </video>
-    <figcaption>The highlights, in 85 seconds. No sound; the captions are in the picture.</figcaption>
+    <figcaption>Highlights from the second day, in 85 seconds. No sound; the captions are in the picture.</figcaption>
   </figure>
 
   <hr class="rule">
@@ -38,57 +38,63 @@
   <section>
     <h2>Why I built it</h2>
     <p>More than twenty years ago I worked on turning the world's paper aeronautical charts into digital data. We wrote to the aviation office of each country and bought the paper. The pages were sent away to be digitized, and we wrote every line of code by hand. It took teams of people and a lot of patience.</p>
-    <p>On the evening of 23 December I sat down with Claude Code and a short brief. Two days later the first version was running.</p>
+    <p>On the evening of 23 December I sat down with Claude Code and a short brief. Two days later the first version was running, and it has grown every day since.</p>
   </section>
 
   <section>
     <h2>What it does</h2>
 
-    <h3>One map from every country's publication</h3>
-    <p>Airspace, airways, airports, navaids and obstacles, from what more than a hundred countries each publish their own way. Airport maps go down to the gates, and every row names its source.</p>
+    <h3>The data of the world, on one map</h3>
+    <p>Airspace, airways, airports, radio aids and obstacles from the official publications of 119 countries, each of which publishes its own way. That is about 44,900 airports and 1.2 million obstacles, with airport maps down to the gates. The publications themselves can be searched and read on the page, and every row names its source.</p>
 
-    <h3>Flight tracks at an airport</h3>
-    <p>Every arrival and departure, drawn from recorded flights. Where many flew the same way, the lines add up.</p>
+    <h3>Live and recorded traffic</h3>
+    <p>Aircraft over the whole world, filtered by airline, type, origin or height. Any flight can be followed, the past days can be played back, and every arrival and departure at an airport can be drawn at once, also in three dimensions.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/tracks.webp" width="1280" height="720">
         <source src="/icarus/tracks.mp4" type="video/mp4">
       </video>
     </figure>
 
-    <h3>An airport</h3>
-    <p>The forecast in words, arrivals and departures as they fly, and the procedures drawn from the coded data beside the official plate.</p>
+    <h3>Airports, charts and procedures</h3>
+    <p>An airport page has the forecast in words, the flights as they fly, the official charts, and the arrival, departure and approach procedures drawn from the coded data beside the official plate. Some 57,600 notices to pilots are tied to the runways, routes and airspace they affect.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/airport.webp" width="1280" height="720">
         <source src="/icarus/airport.mp4" type="video/mp4">
       </video>
     </figure>
 
-    <h3>A route</h3>
-    <p>Los Angeles to New York, with a side view of the ground, the wind and the rough air along the way, the fuel, and a flight plan form.</p>
-    <figure class="film">
-      <video controls muted playsinline preload="none" poster="/icarus/route.webp" width="1280" height="720">
-        <source src="/icarus/route.mp4" type="video/mp4">
-      </video>
-    </figure>
-
     <h3>Weather</h3>
-    <p>Clouds, radar, fronts and winds aloft, with a slider for the next 72 hours.</p>
+    <p>Clouds, radar, fronts, pilot reports, icing, turbulence and winds aloft at seven levels, with a slider for the next 72 hours. Volcanic ash, tropical cyclones and GPS interference are there too.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/weather.webp" width="1280" height="720">
         <source src="/icarus/weather.mp4" type="video/mp4">
       </video>
     </figure>
 
+    <h3>Flight planning</h3>
+    <p>The quickest route over the published airways in today's wind, around restricted areas, with a side view of the ground, cloud and rough air along the way. It works out fuel and route charges, writes the flight plan in the international format, and prints a briefing package.</p>
+    <figure class="film">
+      <video controls muted playsinline preload="none" poster="/icarus/route.webp" width="1280" height="720">
+        <source src="/icarus/route.mp4" type="video/mp4">
+      </video>
+    </figure>
+
     <h3>Procedure design</h3>
-    <p>It drafts an instrument approach to a runway under the international rules, checks it against terrain and obstacles, and draws the protected areas, holding areas and obstacle surfaces. Tools of this kind are usually sold in expensive packages.</p>
+    <p>26 design tools and 29 calculators of a kind usually sold in expensive packages. It drafts approaches, departures and holdings under the American or the international rules, checks each segment against terrain and obstacles, and draws the plate. There is a designer for the most demanding kind of approach, a report on the obstacle surfaces that take effect in 2030, and export in the industry's exchange format, checked against the official schema.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/design.webp" width="1280" height="720">
         <source src="/icarus/design.mp4" type="video/mp4">
       </video>
     </figure>
 
-    <h3>Added since the films</h3>
-    <p>A designer for the most demanding kind of approach, an air traffic control simulator in the browser, tablet apps that work offline in flight, and tools that let an AI agent ask all of it questions.</p>
+    <h3>Two simulators</h3>
+    <p>An air traffic control simulator in the browser: one approach sector for any runway, where aircraft fly the published arrivals, obey typed instructions and read them back, and separation is watched. A fast-time simulator runs a whole day of an airport and its airspace in seconds; its ground movements are still being built.</p>
+
+    <h3>An electronic flight bag</h3>
+    <p>The same thing as a tablet app, with everything on board for a flight without a connection: own position, spoken alerts, a 3D view ahead. The iPad app runs. The Android one is built and not yet tried.</p>
+
+    <h3>Open to agents</h3>
+    <p>You can ask it questions in plain English on the page, and an AI agent can use 37 of its tools directly, from the weather at an airport to drafting an approach.</p>
   </section>
 
   <section>
