@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>builthere.ai | Icarus: the world's aviation data and the tools that work on it</title>
-<meta name="description" content="Charts from 119 countries, live traffic, weather, flight planning, procedure design, two simulators and an electronic flight bag. Built by Jeff Johnson with Claude Code.">
+<meta name="description" content="Charts from 119 countries, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server for AI agents. Built by Jeff Johnson with Claude Code.">
 <link rel="canonical" href="https://builthere.ai/icarus/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://builthere.ai/icarus/">
 <meta property="og:title" content="Icarus: the world's aviation data, and the tools that work on it">
-<meta property="og:description" content="Charts from 119 countries, live traffic, weather, flight planning, procedure design, two simulators and an electronic flight bag. Built with Claude Code.">
+<meta property="og:description" content="Charts from 119 countries, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server for AI agents. Built with Claude Code.">
 <meta property="og:image" content="https://builthere.ai/img/icarus-tracks.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23e8e2d8' text-anchor='middle'%3Eb%3C/text%3E%3C/svg%3E">
@@ -23,7 +23,7 @@
   <header>
     <div class="wordmark"><a href="/">builthere<span>.ai</span></a></div>
     <h1>Icarus: the world's aviation data, and the tools that work on it.</h1>
-    <p class="tagline">Charts, live traffic, weather, flight planning, procedure design, two simulators and an electronic flight bag. A project of my own, built with Claude Code since 23 December 2026, and <strong>not for navigation</strong>.</p>
+    <p class="tagline">Charts, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server for AI agents. A project of my own, made for fun with Claude Code since 23 December 2026, with nothing for sale. It is <strong>not for navigation</strong>.</p>
   </header>
 
   <figure class="film">
@@ -48,7 +48,7 @@
     <p>Airspace, airways, airports, radio aids and obstacles from the official publications of 119 countries, each of which publishes its own way. That is about 44,900 airports and 1.2 million obstacles, with airport maps down to the gates. The publications themselves can be searched and read on the page, and every row names its source.</p>
 
     <h3>Live and recorded traffic</h3>
-    <p>Aircraft over the whole world, filtered by airline, type, origin or height. Any flight can be followed, the past days can be played back, and every arrival and departure at an airport can be drawn at once, also in three dimensions.</p>
+    <p>Aircraft over the whole world, more than 12,000 at a time, filtered by airline, type, origin or height. Any flight can be followed, the past days can be played back, and every arrival and departure at an airport can be drawn at once, also in three dimensions.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/tracks.webp" width="1280" height="720">
         <source src="/icarus/tracks.mp4" type="video/mp4">
@@ -80,21 +80,21 @@
     </figure>
 
     <h3>Procedure design</h3>
-    <p>26 design tools and 29 calculators of a kind usually sold in expensive packages. It drafts approaches, departures and holdings under the American or the international rules, checks each segment against terrain and obstacles, and draws the plate. There is a designer for the most demanding kind of approach, a report on the obstacle surfaces that take effect in 2030, and export in the industry's exchange format, checked against the official schema.</p>
+    <p>26 design tools and 29 calculators of a kind usually sold in expensive packages. It drafts approaches, departures and holdings under the American or the international rules, checks each segment against terrain and obstacles, and draws the plate. There is a designer for the most demanding kind of approach, a report on the obstacle surfaces that take effect in 2030, and export in the industry's exchange format, checked against the official schema. It is a study aid, and a certified designer still has to do the real work.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/design.webp" width="1280" height="720">
         <source src="/icarus/design.mp4" type="video/mp4">
       </video>
     </figure>
 
-    <h3>Two simulators</h3>
-    <p>An air traffic control simulator in the browser: one approach sector for any runway, where aircraft fly the published arrivals, obey typed instructions and read them back, and separation is watched. A fast-time simulator runs a whole day of an airport and its airspace in seconds; its ground movements are still being built.</p>
+    <h3>An air traffic control simulator</h3>
+    <p>You are the approach controller, in the browser, for any runway. Aircraft fly the published arrivals or a day of recorded real traffic, obey typed instructions and answer, and separation is watched. A second simulator, which runs a whole day of an airport in seconds to show delays and queues, is in progress.</p>
 
     <h3>An electronic flight bag</h3>
-    <p>The same thing as a tablet app, with everything on board for a flight without a connection: own position, spoken alerts, a 3D view ahead. The iPad app runs. The Android one is built and not yet tried.</p>
+    <p>The same thing as a tablet app, with everything on board for a flight without a connection: own position, spoken alerts, a 3D view ahead. The iPad app runs on an iPad Pro and is not in the App Store. The Android one is built and not yet tried.</p>
 
-    <h3>Open to agents</h3>
-    <p>You can ask it questions in plain English on the page, and an AI agent can use 37 of its tools directly, from the weather at an airport to drafting an approach.</p>
+    <h3>An MCP server for AI agents</h3>
+    <p>Icarus has an MCP server with 61 tools, so an AI agent such as Claude can use all of it directly. It can look up an airport, read the weather and the notices along a route, check an approach against the obstacles, or draft a new one. On the page itself you can ask in plain English, and it answers from the same data and opens things on the map.</p>
   </section>
 
   <section>
