@@ -135,3 +135,15 @@ footer {
   border: 1px solid var(--rule);
 }
 header + .film { margin-top: 2.2rem; }
+
+pre {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+  margin: 0 0 1.3rem;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}

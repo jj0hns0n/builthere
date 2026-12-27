@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>builthere.ai | Icarus: the world's aviation data and the tools that work on it</title>
-<meta name="description" content="Charts from 119 countries, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server for AI agents. Built by Jeff Johnson with Claude Code.">
+<meta name="description" content="Charts from 119 countries, NOTAMs for the world, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server. Built by Jeff Johnson with Claude Code.">
 <link rel="canonical" href="https://builthere.ai/icarus/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://builthere.ai/icarus/">
 <meta property="og:title" content="Icarus: the world's aviation data, and the tools that work on it">
-<meta property="og:description" content="Charts from 119 countries, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server for AI agents. Built with Claude Code.">
+<meta property="og:description" content="Charts from 119 countries, NOTAMs for the world, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server. Built with Claude Code.">
 <meta property="og:image" content="https://builthere.ai/img/icarus-tracks.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23e8e2d8' text-anchor='middle'%3Eb%3C/text%3E%3C/svg%3E">
@@ -23,7 +23,7 @@
   <header>
     <div class="wordmark"><a href="/">builthere<span>.ai</span></a></div>
     <h1>Icarus: the world's aviation data, and the tools that work on it.</h1>
-    <p class="tagline">Charts, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server for AI agents. A project of my own, made for fun with Claude Code since 23 December 2026, with nothing for sale. It is <strong>not for navigation</strong>.</p>
+    <p class="tagline">Charts, NOTAMs, live traffic, weather, flight planning, procedure design, an air traffic control simulator, an electronic flight bag and an MCP server for AI agents. A project of my own, made for fun with Claude Code since 23 December 2026, with nothing for sale. It is <strong>not for navigation</strong>.</p>
   </header>
 
   <figure class="film">
@@ -38,17 +38,22 @@
   <section>
     <h2>Why I built it</h2>
     <p>More than twenty years ago I worked on turning the world's paper aeronautical charts into digital data. We wrote to the aviation office of each country and bought the paper. The pages were sent away to be digitized, and we wrote every line of code by hand. It took teams of people and a lot of patience.</p>
-    <p>On the evening of 23 December I sat down with Claude Code and a short brief. Two days later the first version was running, and it has grown every day since.</p>
+    <p>On the evening of 23 December I sat down with Claude Code and a short brief. Two days later the first version was running. Four days in, it is about 100,000 lines of Go with 26,000 more of tests, and it does what is listed below.</p>
   </section>
 
   <section>
     <h2>What it does</h2>
 
     <h3>The data of the world, on one map</h3>
-    <p>Airspace, airways, airports, radio aids and obstacles from the official publications of 119 countries, each of which publishes its own way. That is about 44,900 airports and 1.2 million obstacles, with airport maps down to the gates. The publications themselves can be searched and read on the page, and every row names its source.</p>
+    <p>Airspace, airways, waypoints, radio aids, airports and obstacles, read from the official publications of 119 countries. Each country publishes its own way, as web pages, as PDF or in one of the industry's exchange formats, and all of it lands in one set of tables: about 44,900 airports, 115,800 points, 55,100 route segments, 28,200 airspaces and 1.2 million obstacles. Every row names its source.</p>
+    <p>Airport maps go down to runways, taxiways and gates all over the world. The publications themselves can be searched and read on the page, and a page called "How fresh is the data?" shows the state of all 212 countries and territories.</p>
+
+    <h3>NOTAMs for the whole world</h3>
+    <p>About 60,000 notices to pilots at any moment, from the official feeds. Each one is put into words, given a rank so the closures come first, and drawn where its text describes a shape. It is tied to the runway, radio aid, route or airspace it names, so a closed runway turns red on the map and a click on a route shows the notices about it. Every notice is kept for good, so the history of an airport can be read back.</p>
 
     <h3>Live and recorded traffic</h3>
-    <p>Aircraft over the whole world, more than 12,000 at a time, filtered by airline, type, origin or height. Any flight can be followed, the past days can be played back, and every arrival and departure at an airport can be drawn at once, also in three dimensions.</p>
+    <p>Aircraft over the whole world, more than 12,000 at a time, filtered by airline, type, origin, height or speed. Any flight can be followed with its route and progress. The past days play back on a slider, with the weather of the time.</p>
+    <p>Every arrival and departure at an airport can be drawn at once from the recorded flights, in two or three dimensions. The tracks can be grouped into the paths that flights actually use, checked for where they left controlled airspace, and airports can be ranked by how late their flights are running.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/tracks.webp" width="1280" height="720">
         <source src="/icarus/tracks.mp4" type="video/mp4">
@@ -56,23 +61,23 @@
     </figure>
 
     <h3>Airports, charts and procedures</h3>
-    <p>An airport page has the forecast in words, the flights as they fly, the official charts, and the arrival, departure and approach procedures drawn from the coded data beside the official plate. Some 57,600 notices to pilots are tied to the runways, routes and airspace they affect.</p>
+    <p>An airport page has the forecast in words, arrivals and departures as they fly, and the official entry for some 21,000 airports, with 5,800 official charts and every US approach plate. Arrival, departure and approach procedures are drawn from the coded data beside the official plate, which can also be laid on the map. There are 9,200 coded procedures from outside the United States, read from tables printed in 31 countries' publications.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/airport.webp" width="1280" height="720">
         <source src="/icarus/airport.mp4" type="video/mp4">
       </video>
     </figure>
 
-    <h3>Weather</h3>
-    <p>Clouds, radar, fronts, pilot reports, icing, turbulence and winds aloft at seven levels, with a slider for the next 72 hours. Volcanic ash, tropical cyclones and GPS interference are there too.</p>
+    <h3>Weather and hazards</h3>
+    <p>Airport reports and forecasts, pilot reports, radar, satellite cloud from five satellites joined into one picture, fronts, and wind at seven heights. Icing and turbulence are worked out from the forecast model. A slider looks 72 hours ahead. Volcanic ash, tropical cyclones, GPS interference and space weather are there too.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/weather.webp" width="1280" height="720">
         <source src="/icarus/weather.mp4" type="video/mp4">
       </video>
     </figure>
 
-    <h3>Flight planning</h3>
-    <p>The quickest route over the published airways in today's wind, around restricted areas, with a side view of the ground, cloud and rough air along the way. It works out fuel and route charges, writes the flight plan in the international format, and prints a briefing package.</p>
+    <h3>Flight planning and briefing</h3>
+    <p>The quickest route over the published airways in today's wind, through free route airspace and around restricted areas, or any of 55,000 routes the FAA publishes. A side view shows the ground, cloud, icing and rough air along the way. It works out fuel and route charges, writes the flight plan in the international format, and prints a briefing with the weather and notices for the route. Nothing is filed.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/route.webp" width="1280" height="720">
         <source src="/icarus/route.mp4" type="video/mp4">
@@ -80,7 +85,8 @@
     </figure>
 
     <h3>Procedure design</h3>
-    <p>26 design tools and 29 calculators of a kind usually sold in expensive packages. It drafts approaches, departures and holdings under the American or the international rules, checks each segment against terrain and obstacles, and draws the plate. There is a designer for the most demanding kind of approach, a report on the obstacle surfaces that take effect in 2030, and export in the industry's exchange format, checked against the official schema. It is a study aid, and a certified designer still has to do the real work.</p>
+    <p>26 design tools and 29 calculators of a kind usually sold in expensive packages, with more being added. It drafts approaches, departures and holdings under the American or the international rules, checks every segment against terrain and obstacles, says what sets each altitude, and draws the plate.</p>
+    <p>For the most demanding kind of approach, the curved ones flown between mountains, you give it a runway and a starting point and it searches real terrain for a path, then checks the result against the manual paragraph by paragraph. It reports which obstacles stand through an airport's protected surfaces today and under the rules that take effect in 2030. Anything drawn can be exported in the industry's exchange format, checked against the official schema. It is a study aid, and a certified designer still has to do the real work.</p>
     <figure class="film">
       <video controls muted playsinline preload="none" poster="/icarus/design.webp" width="1280" height="720">
         <source src="/icarus/design.mp4" type="video/mp4">
@@ -88,20 +94,59 @@
     </figure>
 
     <h3>An air traffic control simulator</h3>
-    <p>You are the approach controller, in the browser, for any runway. Aircraft fly the published arrivals or a day of recorded real traffic, obey typed instructions and answer, and separation is watched. A second simulator, which runs a whole day of an airport in seconds to show delays and queues, is in progress.</p>
+    <p>You are the approach controller, in the browser, at any airport whose procedures it holds. Aircraft fly the published arrivals, or a real hour of recorded traffic. They obey typed instructions and read them back. Separation, wake spacing and low altitude are watched, and the exercise is scored at the end.</p>
+    <p>An instructor can add traffic, close the runway, change the wind or declare an emergency. Several people can share one exercise by a link. It can be paused, sped up, wound back and saved, because the same instructions always produce the same exercise. There is a 3D mode with real terrain. Tower and en-route sectors are not begun.</p>
+    <figure class="film">
+      <video controls muted playsinline preload="none" poster="/icarus/atc.webp" width="1280" height="720">
+        <source src="/icarus/atc.mp4" type="video/mp4">
+      </video>
+      <figcaption>Two arrivals into San Diego, filmed on 27 December, the day the simulator was started.</figcaption>
+    </figure>
+
+    <h3>A fast-time simulator, in progress</h3>
+    <p>A second simulator runs a whole day of an airport and its airspace in seconds, to show where the delays and queues come from. Schedules, runway capacity, the airspace and the terminal are in. Aircraft moving on the ground are being built.</p>
 
     <h3>An electronic flight bag</h3>
-    <p>The same thing as a tablet app, with everything on board for a flight without a connection: own position, spoken alerts, a 3D view ahead. The iPad app runs on an iPad Pro and is not in the App Store. The Android one is built and not yet tried.</p>
+    <p>The same program runs inside a tablet, with everything on board for a flight without a connection: the map, terrain, procedures, the planner and the design tools. It shows your own position, speaks alerts for terrain, obstacles, airspace and traffic, and has a view ahead in which the ground is coloured by how far it is below you. The iPad app runs on an iPad Pro and is not in the App Store. The Android one is built and not yet tried.</p>
 
     <h3>An MCP server for AI agents</h3>
-    <p>Icarus has an MCP server with 61 tools, so an AI agent such as Claude can use all of it directly. It can look up an airport, read the weather and the notices along a route, check an approach against the obstacles, or draft a new one. On the page itself you can ask in plain English, and it answers from the same data and opens things on the map.</p>
+    <p>Icarus has an MCP server with 61 tools, so an AI agent such as Claude can use nearly all of it directly. An agent can look up an airport and its charts, read the weather and the notices along a route, ask which runway is in use or how many flights went around yesterday, check a procedure against the obstacles, or draft a new approach. On the page itself you can ask in plain English, and a model running on my own hardware answers from the same tools and opens things on the map.</p>
+
+    <h3>Checking other people's data</h3>
+    <p>Upload a file in either of the industry's two main formats and it reports the errors, without storing anything. On real published files it finds runways shorter than the distance between their own ends, and airspace whose floor is above its ceiling.</p>
   </section>
 
   <section>
-    <h2>How it was built</h2>
-    <p>This is not vibecoding. I know this subject: what the publications are, how the data goes wrong and what a correct answer looks like. Somebody who designs procedures for a living told us what was missing.</p>
-    <p>Claude works under written rules I've built up over many projects. One language, Go, with only its standard library. No invented data. Every source is named. Results are compared with what each country printed, and misses and false alarms are counted separately.</p>
-    <p>After the first two days it was 38,600 lines of Go with 9,000 more of tests, in one 19 MB program on one small virtual machine at my house.</p>
+    <h2>How it is built</h2>
+    <p>One Go program does everything: it reads the publications, builds the database, and serves the pages, the data and about 90 endpoints. It uses Go's standard library plus one SQLite driver. DuckDB holds the data, and a small tile server sits beside it. The whole site runs on one virtual machine at my house, with four cores and 12 GB.</p>
+    <p>The page is plain HTML and 4,100 lines of JavaScript in 45 files. There is no framework, no npm and no build step. The only libraries are MapLibre GL for the map and one for showing PDF files on tablets.</p>
+    <p>The tablet apps are the same Go program and the same page inside a thin shell: 232 lines of Swift on the iPad and 309 lines of Java on Android. A publication that arrives as PDF is first turned back into table cells, so PDF and web pages go through one set of readers.</p>
+  </section>
+
+  <section>
+    <h2>The WebGL</h2>
+    <p>The 3D view, the radar scope and the fast-time playback are hand-written WebGL: shaders in plain strings and buffers filled by our own code. There is no Three.js and no deck.gl. MapLibre supplies the camera and the terrain, and three small layers draw the rest.</p>
+    <p><strong>Precision at world scale.</strong> A graphics card works in 32-bit numbers, which keep about seven digits. That is too few to place an aircraft on a map of the whole world. So every shape is stored relative to a nearby origin, and the origin is folded into the camera matrix in 64-bit arithmetic before it is sent to the card:</p>
+<pre><code>const s = args.defaultProjectionData.mainMatrix, o = three.origin;
+const m = Float64Array.from(s);
+for (let i = 0; i &lt; 4; i++) m[12 + i] = s[i] * o.x + s[4 + i] * o.y + s[12 + i];</code></pre>
+    <p><strong>Lines of constant width.</strong> WebGL draws lines one pixel wide, so each segment is two triangles. Every corner carries both ends of its segment, and the shader projects both and pushes the corner sideways by a number of screen pixels. A track stays the same width at any tilt or distance:</p>
+<pre><code>vec2 d = (q.xy / q.w - p.xy / p.w) * v * s.y; float l = length(d);
+d = l &gt; 0.0 ? d / l : vec2(1.0, 0.0);
+p.xy += vec2(-d.y, d.x) * s.x * s.z / v * p.w;</code></pre>
+    <p><strong>Thousands of flights as density.</strong> Each recorded track is drawn at its real height with an opacity that falls with the square root of the number of tracks. A few flights look solid, and thousands show where most of them flew.</p>
+    <p><strong>Airspace as glass walls.</strong> Every boundary becomes a nearly transparent wall from its floor to its ceiling, with a brighter top edge, so you can see what a flight is inside.</p>
+    <p><strong>Aircraft that do not jump.</strong> Between position reports an aircraft is carried forward by its own speed, track and climb. When a new report arrives, the difference is kept and faded out over a second, so the motion stays smooth.</p>
+    <p><strong>Wind you can read from the side.</strong> In 3D the wind is drawn as real chart barbs at seven heights, with the feathers leaning upward so they read from any angle.</p>
+    <p><strong>A radar scope drawn by arithmetic.</strong> Targets, history dots and alert rings in the simulator are computed in the fragment shader, so they stay sharp at any size. Each label tries eight positions and moves only when another is clearly better, which keeps labels from flickering.</p>
+    <p><strong>A whole airport in three draw calls.</strong> The fast-time playback draws every aircraft, vehicle and passenger with instancing, and aircraft are drawn at their true wingspan so they fit their stands.</p>
+  </section>
+
+  <section>
+    <h2>How it is checked</h2>
+    <p>I know this subject: what the publications are, how the data goes wrong and what a correct answer looks like. Somebody who designs procedures for a living told us what was missing. That is why this is not vibecoding.</p>
+    <p>Claude works under written rules I've built up over many projects. Geometry is never invented: it is corrected from the publication with the reason recorded, or left empty. Every source is named. A mistyped figure is refused by name and never replaced with a default.</p>
+    <p>Results are compared with what was printed. Every route leg is measured against the distance its country prints, and more than 99 % agree in every source. The disagreements have turned up real errors in official publications. The design maths is held to the worked examples in the FAA's and ICAO's own manuals. The terrain alerts were run against recorded flights, and false alarms and misses are counted separately. There are 716 tests, and a headless browser opens the real pages and presses the buttons.</p>
     <p>A few years ago this would have been a large contract. Now it takes a Claude subscription and somebody who knows the subject.</p>
   </section>
 
