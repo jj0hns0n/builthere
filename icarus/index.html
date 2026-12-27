@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>builthere.ai | Icarus: the world's airspace on one map</title>
+<meta name="description" content="Icarus puts the aeronautical data that more than a hundred countries publish on one map, with live aircraft, weather and procedure design tools. Built by Jeff Johnson with Claude Code.">
+<link rel="canonical" href="https://builthere.ai/icarus/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://builthere.ai/icarus/">
+<meta property="og:title" content="Icarus: the world's airspace on one map">
+<meta property="og:description" content="The aeronautical data that more than a hundred countries publish, on one map, with live aircraft, weather and procedure design tools. Built with Claude Code.">
+<meta property="og:image" content="https://builthere.ai/img/icarus-tracks.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23e8e2d8' text-anchor='middle'%3Eb%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="wordmark"><a href="/">builthere<span>.ai</span></a></div>
+    <h1>Icarus: the world's airspace on one map.</h1>
+    <p class="tagline">A project of my own, built with Claude Code from 23 December 2026. It's for planning and exploration, and <strong>not for navigation</strong>.</p>
+  </header>
+
+  <figure class="film">
+    <video controls muted playsinline preload="none" poster="/icarus/highlights.webp" width="1280" height="720">
+      <source src="/icarus/highlights.mp4" type="video/mp4">
+    </video>
+    <figcaption>The highlights, in 85 seconds. No sound; the captions are in the picture.</figcaption>
+  </figure>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Why I built it</h2>
+    <p>More than twenty years ago I worked on turning the world's paper aeronautical charts into digital data. We wrote to the aviation office of each country and bought the paper. The pages were sent away to be digitized, and we wrote every line of code by hand. It took teams of people and a lot of patience.</p>
+    <p>On the evening of 23 December I sat down with Claude Code and a short brief. Two days later the first version was running.</p>
+  </section>
+
+  <section>
+    <h2>What it does</h2>
+
+    <h3>One map from every country's publication</h3>
+    <p>Airspace, airways, airports, navaids and obstacles, from what more than a hundred countries each publish their own way. Airport maps go down to the gates, and every row names its source.</p>
+
+    <h3>Flight tracks at an airport</h3>
+    <p>Every arrival and departure, drawn from recorded flights. Where many flew the same way, the lines add up.</p>
+    <figure class="film">
+      <video controls muted playsinline preload="none" poster="/icarus/tracks.webp" width="1280" height="720">
+        <source src="/icarus/tracks.mp4" type="video/mp4">
+      </video>
+    </figure>
+
+    <h3>An airport</h3>
+    <p>The forecast in words, arrivals and departures as they fly, and the procedures drawn from the coded data beside the official plate.</p>
+    <figure class="film">
+      <video controls muted playsinline preload="none" poster="/icarus/airport.webp" width="1280" height="720">
+        <source src="/icarus/airport.mp4" type="video/mp4">
+      </video>
+    </figure>
+
+    <h3>A route</h3>
+    <p>Los Angeles to New York, with a side view of the ground, the wind and the rough air along the way, the fuel, and a flight plan form.</p>
+    <figure class="film">
+      <video controls muted playsinline preload="none" poster="/icarus/route.webp" width="1280" height="720">
+        <source src="/icarus/route.mp4" type="video/mp4">
+      </video>
+    </figure>
+
+    <h3>Weather</h3>
+    <p>Clouds, radar, fronts and winds aloft, with a slider for the next 72 hours.</p>
+    <figure class="film">
+      <video controls muted playsinline preload="none" poster="/icarus/weather.webp" width="1280" height="720">
+        <source src="/icarus/weather.mp4" type="video/mp4">
+      </video>
+    </figure>
+
+    <h3>Procedure design</h3>
+    <p>It drafts an instrument approach to a runway under the international rules, checks it against terrain and obstacles, and draws the protected areas, holding areas and obstacle surfaces. Tools of this kind are usually sold in expensive packages.</p>
+    <figure class="film">
+      <video controls muted playsinline preload="none" poster="/icarus/design.webp" width="1280" height="720">
+        <source src="/icarus/design.mp4" type="video/mp4">
+      </video>
+    </figure>
+
+    <h3>Added since the films</h3>
+    <p>A designer for the most demanding kind of approach, an air traffic control simulator in the browser, tablet apps that work offline in flight, and tools that let an AI agent ask all of it questions.</p>
+  </section>
+
+  <section>
+    <h2>How it was built</h2>
+    <p>This is not vibecoding. I know this subject: what the publications are, how the data goes wrong and what a correct answer looks like. Somebody who designs procedures for a living told us what was missing.</p>
+    <p>Claude works under written rules I've built up over many projects. One language, Go, with only its standard library. No invented data. Every source is named. Results are compared with what each country printed, and misses and false alarms are counted separately.</p>
+    <p>After the first two days it was 38,600 lines of Go with 9,000 more of tests, in one 19 MB program on one small virtual machine at my house.</p>
+    <p>A few years ago this would have been a large contract. Now it takes a Claude subscription and somebody who knows the subject.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Have a look</h2>
+    <p>Icarus is at <a href="https://icarus.builthere.ai">icarus.builthere.ai</a>, behind a password. Ask me and I'll send it. If you'd like to hire me and my agents, write to me.</p>
+    <a class="email" href="mailto:jeff@builthere.ai">jeff@builthere.ai</a>
+  </section>
+
+  <footer>
+    <a href="/">builthere.ai</a> &middot; Jeff Johnson &middot; North County San Diego, California &middot; <a href="https://www.linkedin.com/company/built-here-ai">LinkedIn</a>
+  </footer>
+</main>
+<script data-goatcounter="https://stats.builthere.ai/count" async src="https://stats.builthere.ai/count.js"></script>
+</body>
+</html>

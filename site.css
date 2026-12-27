@@ -124,3 +124,14 @@ footer {
 @media (max-width: 30rem) {
   .shots, .diagram .pair { grid-template-columns: 1fr; }
 }
+
+.film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0c1218;
+  border-radius: 6px;
+  border: 1px solid var(--rule);
+}
+header + .film { margin-top: 2.2rem; }
